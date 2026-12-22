@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión — ZYNEX Academia</title>
+  <link rel="icon" href="img/logo-zynex.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth">
+
+<div class="auth-shell">
+  <!-- Panel de marca -->
+  <aside class="auth-brand">
+    <a href="index.html" class="logo"><img src="img/logo-zynex-blanco.png" alt="ZYNEX"><span>Academia</span></a>
+
+    <div class="auth-brand__mid">
+      <h1>Aprende habilidades <span class="y">que te contratan.</span></h1>
+      <p>Continúa tus cursos, presenta tus exámenes y obtén tu certificado oficial Zynex.</p>
+
+      <div class="auth-preview">
+        <div class="auth-preview__row">
+          <div class="thumb t1"><span>&lt;/&gt;</span></div>
+          <div><b>Programación Web</b><small>Módulo 2 · CSS y Diseño Web</small></div>
+        </div>
+        <div class="row-sb"><small>Tu progreso</small><b class="y">33%</b></div>
+        <div class="progress"><i style="width:33%"></i></div>
+      </div>
+
+      <ul class="auth-points">
+        <li><i data-lucide="layers"></i> Paga solo el módulo que vas a tomar</li>
+        <li><i data-lucide="clipboard-check"></i> Exámenes con calificación al instante</li>
+        <li><i data-lucide="award"></i> Certificado oficial verificable</li>
+      </ul>
+    </div>
+
+    <small class="auth-brand__foot">© 2026 ZYNEX · Desarrollo de software y agentes de IA</small>
+  </aside>
+
+  <!-- Formulario -->
+  <main class="auth-form">
+    <a href="index.html" class="auth-back"><i data-lucide="arrow-left"></i> Volver al inicio</a>
+
+    <div class="auth-card">
+      <div class="auth-tabs" data-group>
+        <button class="is-active" data-item data-view="login">Iniciar sesión</button>
+        <button data-item data-view="registro">Crear cuenta</button>
+      </div>
+
+      <!-- LOGIN -->
+      <form id="login" class="auth-view" action="mis-cursos.html">
+        <h2>¡Bienvenido de nuevo!</h2>
+        <p class="muted">Ingresa a tu campus para continuar aprendiendo.</p>
+
+        <div class="field"><label>Correo electrónico</label>
+          <div class="input-ic"><i data-lucide="mail"></i><input type="email" placeholder="tucorreo@ejemplo.com" value="enrique@correo.com"></div>
+        </div>
+        <div class="field"><label>Contraseña</label>
+          <div class="input-ic"><i data-lucide="lock"></i><input type="password" placeholder="••••••••" value="demo1234"><button type="button" class="eye" data-demo aria-label="Mostrar contraseña"><i data-lucide="eye"></i></button></div>
+        </div>
+
+        <div class="auth-row">
+          <label class="checkbox"><input type="checkbox" checked> Recordarme</label>
+          <a href="#" data-demo class="auth-link">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button type="submit" class="btn btn--yellow btn--block btn--lg">Iniciar sesión <i data-lucide="arrow-right"></i></button>
+
+        <div class="divider"><span>o continúa con</span></div>
+        <div class="socials">
+          <button type="button" class="btn btn--line btn--block" data-demo><svg viewBox="0 0 24 24" width="18" height="18"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.6 3.8-5.5 3.8-3.3 0-6-2.7-6-6.1s2.7-6.1 6-6.1c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.8 3.2 14.6 2.2 12 2.2 6.6 2.2 2.2 6.6 2.2 12s4.4 9.8 9.8 9.8c5.7 0 9.4-4 9.4-9.6 0-.6-.1-1.1-.2-1.6H12z"/></svg> Google</button>
+          <button type="button" class="btn btn--line btn--block" data-demo><svg viewBox="0 0 24 24" width="18" height="18"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg> Facebook</button>
+        </div>
+
+        <p class="auth-foot">¿No tienes cuenta? <a href="#" class="auth-link" data-go="registro">Regístrate gratis</a></p>
+      </form>
+
+      <!-- REGISTRO -->
+      <form id="registro" class="auth-view" action="mis-cursos.html" hidden>
+        <h2>Crea tu cuenta</h2>
+        <p class="muted">Empieza hoy con tu primer módulo.</p>
+
+        <div class="field"><label>Nombre completo</label>
+          <div class="input-ic"><i data-lucide="user"></i><input placeholder="Tu nombre"></div>
+        </div>
+        <div class="field"><label>Correo electrónico</label>
+          <div class="input-ic"><i data-lucide="mail"></i><input type="email" placeholder="tucorreo@ejemplo.com"></div>
+        </div>
+        <div class="field"><label>Contraseña</label>
+          <div class="input-ic"><i data-lucide="lock"></i><input type="password" placeholder="Mínimo 8 caracteres"></div>
+        </div>
+        <div class="field"><label>Soy</label>
+          <div class="role-opts" data-group>
+            <button type="button" class="pay-method is-active" data-item><span class="radio"></span>Estudiante</button>
+            <button type="button" class="pay-method" data-item><span class="radio"></span>Instructor</button>
+          </div>
+        </div>
+
+        <label class="checkbox" style="margin-bottom:18px"><input type="checkbox" checked> Acepto los <a href="#" data-demo class="auth-link">Términos</a> y el <a href="#" data-demo class="auth-link">Aviso de privacidad</a></label>
+
+        <button type="submit" class="btn btn--yellow btn--block btn--lg">Crear cuenta <i data-lucide="arrow-right"></i></button>
+        <p class="auth-foot">¿Ya tienes cuenta? <a href="#" class="auth-link" data-go="login">Inicia sesión</a></p>
+      </form>
+    </div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/demo.js"></script>
+<script>
+  // Cambia entre "Iniciar sesión" y "Crear cuenta" (solo visual)
+  const show = (id) => {
+    document.querySelectorAll('.auth-view').forEach(v => v.hidden = v.id !== id);
+    document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('is-active', b.dataset.view === id));
+  };
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => show(b.dataset.view)));
+  document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); show(a.dataset.go); }));
+  if (location.hash === '#registro') show('registro');
+</script>
+</body>
+</html>

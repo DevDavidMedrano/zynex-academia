@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pago — ZYNEX Academia</title>
+  <link rel="icon" href="img/logo-zynex.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a href="index.html" class="logo"><img src="img/logo-zynex-blanco.png" alt="ZYNEX"><span>Academia</span></a>
+    <span style="margin-left:auto;color:var(--text-d);font-size:13px;display:inline-flex;gap:6px;align-items:center"><i data-lucide="shield-check"></i> Pago 100% seguro</span>
+  </div>
+</header>
+
+<main class="wrap checkout">
+  <section>
+    <h1>Finalizar compra</h1>
+
+    <h2 style="font-size:18px;margin-bottom:12px">Datos de facturación</h2>
+    <div class="fields-2">
+      <div class="field"><label>Nombre completo</label><input value="Enrique Zalazar"></div>
+      <div class="field"><label>Correo electrónico</label><input value="enrique@correo.com"></div>
+    </div>
+    <div class="fields-2">
+      <div class="field"><label>País</label><select><option>México</option></select></div>
+      <div class="field"><label>Estado</label><select><option>Nuevo León</option></select></div>
+    </div>
+
+    <h2 style="font-size:18px;margin:18px 0 12px">Método de pago</h2>
+    <div data-group>
+      <div class="pay-method is-active" data-item><span class="radio"></span><i data-lucide="credit-card"></i> Tarjeta de crédito o débito <small>Visa · Mastercard · AMEX</small></div>
+      <div class="pay-method" data-item><span class="radio"></span><i data-lucide="store"></i> Pago en OXXO <small>Referencia válida 48 h</small></div>
+      <div class="pay-method" data-item><span class="radio"></span><i data-lucide="landmark"></i> Transferencia SPEI <small>Acreditación inmediata</small></div>
+      <div class="pay-method" data-item><span class="radio"></span><i data-lucide="wallet"></i> Mercado Pago <small>Meses sin intereses</small></div>
+    </div>
+
+    <div class="field" style="margin-top:16px"><label>Número de tarjeta</label><input placeholder="1234 5678 9012 3456"></div>
+    <div class="fields-2">
+      <div class="field"><label>Vencimiento</label><input placeholder="MM / AA"></div>
+      <div class="field"><label>CVC</label><input placeholder="123"></div>
+    </div>
+  </section>
+
+  <aside class="summary">
+    <h2>Resumen del pedido</h2>
+    <div class="sum-item">
+      <div class="thumb t1"><span>&lt;/&gt;</span></div>
+      <div><b>Programación Web</b><br><small class="muted">Módulo 2: CSS y Diseño Web</small></div>
+    </div>
+    <div class="sum-line"><span class="muted">Precio original</span><s class="muted">$1,299.00</s></div>
+    <div class="sum-line"><span class="muted">Descuento</span><span style="color:#0a7d3e">−$800.00</span></div>
+    <div class="coupon"><input placeholder="Código de cupón"><button class="btn btn--black btn--sm" data-demo>Aplicar</button></div>
+    <div class="sum-line sum-total"><span>Total</span><span>$499.00 MXN</span></div>
+    <a href="aprender.html" class="btn btn--yellow btn--block btn--lg" style="margin-top:18px"><i data-lucide="lock"></i> Pagar y desbloquear</a>
+    <p class="guarantee">Al completar tu compra aceptas los Términos de servicio.<br>Garantía de reembolso de 30 días.</p>
+  </aside>
+</main>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

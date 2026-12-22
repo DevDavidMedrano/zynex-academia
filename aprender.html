@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programación Web — Campus ZYNEX</title>
+  <link rel="icon" href="img/logo-zynex.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="app">
+<div class="app-shell">
+
+  <aside class="side">
+    <a href="index.html" class="logo"><img src="img/logo-zynex-blanco.png" alt="ZYNEX"><span>Academia</span></a>
+    <nav>
+      <a href="mis-cursos.html"><i data-lucide="home"></i>Inicio</a>
+      <a href="aprender.html" class="is-active"><i data-lucide="book-open"></i>Mis Cursos</a>
+      <a href="index.html#populares"><i data-lucide="compass"></i>Explorar Cursos</a>
+      <a href="pago.html"><i data-lucide="credit-card"></i>Pagos y Planes</a>
+      <a href="#" data-demo><i data-lucide="award"></i>Certificados</a>
+      <a href="#" data-demo><i data-lucide="trending-up"></i>Mis Avances</a>
+      <a href="#" data-demo><i data-lucide="message-square"></i>Mensajes</a>
+      <a href="#" data-demo><i data-lucide="help-circle"></i>Soporte</a>
+    </nav>
+    <div class="promo">
+      <div class="promo__ic"><i data-lucide="trophy"></i></div>
+      <h4>Obtén tu Certificado Oficial</h4>
+      <p>Al completar todos los módulos</p>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="app-top">
+      <label class="search"><i data-lucide="search"></i><input type="search" placeholder="Buscar cursos, clases o temas..."></label>
+      <div class="right">
+        <button class="icon-btn" data-demo aria-label="Notificaciones"><i data-lucide="bell"></i><span class="ping"></span></button>
+        <div class="user">
+          <span class="avatar">EZ</span>
+          <div><b>Enrique Zalazar</b><small>Estudiante</small></div>
+          <i data-lucide="chevron-down"></i>
+        </div>
+      </div>
+    </header>
+
+    <div class="app-content">
+      <!-- Columna principal -->
+      <section>
+        <div class="app-crumbs"><i data-lucide="home"></i><i data-lucide="chevron-right"></i><a href="mis-cursos.html">Mis Cursos</a><i data-lucide="chevron-right"></i><b>Programación Web</b></div>
+
+        <div class="c-head">
+          <div class="thumb t1"><span>&lt;/&gt;</span></div>
+          <div>
+            <span class="badge badge--yellow">Curso de Preparatoria</span>
+            <h1>Programación Web</h1>
+            <p>Aprende a desarrollar sitios y aplicaciones web desde cero.</p>
+            <div class="c-meta">
+              <span><i data-lucide="layers"></i> 3 Módulos</span>
+              <span><i data-lucide="monitor-play"></i> 14 Videos</span>
+              <span><i data-lucide="bar-chart-3"></i> Nivel: Básico - Intermedio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs" data-group>
+          <button class="is-active" data-item><i data-lucide="play-square"></i> Contenido del Curso</button>
+          <button data-item><i data-lucide="folder-open"></i> Recursos</button>
+          <button data-item><i data-lucide="messages-square"></i> Foro</button>
+          <button data-item><i data-lucide="megaphone"></i> Anuncios</button>
+        </div>
+
+        <div class="panel">
+          <div class="mod-head">
+            <span class="check"><i data-lucide="check"></i></span>
+            <div><h3>Módulo 1: Fundamentos de la Web</h3><p>Completa las 14 clases y presenta el examen.</p></div>
+            <div class="end"><span class="pill-ok"><i data-lucide="check"></i> Completado</span><button class="round" aria-label="Contraer"><i data-lucide="chevron-up"></i></button></div>
+          </div>
+
+          <div class="lessons">
+            <div class="lesson"><div class="thumb t1 mini"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span class="dur">08:24</span></div><span>1. ¿Qué es la programación web?</span><span class="seen"><i data-lucide="check"></i><b>Visto</b></span></div>
+            <div class="lesson"><div class="thumb t3 mini"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span class="dur">10:17</span></div><span>2. Herramientas de desarrollo</span><span class="seen"><i data-lucide="check"></i><b>Visto</b></span></div>
+            <div class="lesson"><div class="thumb t6 mini"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span class="dur">12:30</span></div><span>3. Introducción a HTML</span><span class="seen"><i data-lucide="check"></i><b>Visto</b></span></div>
+            <div class="lesson"><div class="thumb t2 mini"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span class="dur">11:09</span></div><span>4. Estructura de una página web</span><span class="seen"><i data-lucide="check"></i><b>Visto</b></span></div>
+            <div class="dots">•••</div>
+            <div class="lesson"><div class="thumb t7 mini"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span class="dur">15:42</span></div><span>14. Proyecto práctico del módulo</span><span class="seen"><i data-lucide="check"></i><b>Visto</b></span></div>
+
+            <div class="exam">
+              <div class="ic"><i data-lucide="file-text"></i></div>
+              <div><h4>Examen del Módulo 1</h4><p>Evalúa tus conocimientos del módulo.</p></div>
+              <div class="end"><span class="pill-ok">Aprobado <i data-lucide="check"></i></span><br>Calificación: <b>9.5 / 10</b></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="locked-mod">
+            <span class="lock"><i data-lucide="lock"></i></span>
+            <div><h3>Módulo 2: CSS y Diseño Web</h3><p>Desbloquéalo realizando el pago del siguiente módulo.</p></div>
+            <a href="pago.html" class="btn btn--yellow"><i data-lucide="lock-open"></i> Desbloquear Módulo</a>
+          </div>
+        </div>
+
+        <div class="panel" style="opacity:.6">
+          <div class="locked-mod">
+            <span class="lock lock--off"><i data-lucide="lock"></i></span>
+            <div><h3>Módulo 3: JavaScript y Proyecto Final</h3><p>Disponible al aprobar el Módulo 2.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Columna lateral -->
+      <aside class="side-col">
+        <div class="prog-card">
+          <h3>Tu Progreso del Curso</h3>
+          <div class="ring-row">
+            <div class="ring"><b>33%</b></div>
+            <p>1 de 3 Módulos<br>completados</p>
+          </div>
+        </div>
+
+        <div class="mods">
+          <div class="mod-row"><span class="check"><i data-lucide="check"></i></span><div><b>Módulo 1: Fundamentos de la Web</b><small>14/14 videos · Examen aprobado</small></div></div>
+          <div class="mod-row is-next"><span class="lock"><i data-lucide="lock"></i></span><div><b>Módulo 2: CSS y Diseño Web</b><small>Pago requerido para desbloquear</small></div></div>
+          <div class="mod-row"><span class="lock lock--off"><i data-lucide="lock"></i></span><div><b>Módulo 3: JavaScript y Proyecto Final</b><small>Bloqueado</small></div></div>
+        </div>
+
+        <div class="unlock">
+          <div class="unlock__top">
+            <div class="ic"><i data-lucide="credit-card"></i></div>
+            <h3>Desbloquea el Módulo 2</h3>
+          </div>
+          <p>Continúa tu formación y accede al siguiente módulo del curso.</p>
+          <div class="amount">$499 <small>MXN</small></div>
+          <a href="pago.html" class="btn btn--black btn--block btn--lg"><i data-lucide="shopping-cart"></i> Pagar y Desbloquear</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>
